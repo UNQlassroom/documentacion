@@ -16,7 +16,7 @@ Las funcionalidades desarrolladas en esta iteración incluyen:
 ### Decisiones tomadas
 
 #### Modelo de co-responsabilidad docente simétrica y preservación del invariante del curso
-Para reflejar la dinámica real de las cátedras universitarias (compuestas por profesores titulares, adjuntos y auxiliares), se evolucionó el modelo de dominio desde un propietario único (*owner*) hacia una colección Many-to-Many (`cursos_docentes`). Cualquier docente vinculado al curso adquiere de forma transparente los mismos privilegios de gestión. Asimismo, se implementó como regla de negocio crítica la imposibilidad de dejar un curso sin docentes.
+Para reflejar la dinámica real de las cursadas universitarias (compuestas por profesores titulares, adjuntos y auxiliares), se evolucionó el modelo de dominio desde un propietario único (*owner*) hacia una colección Many-to-Many (`cursos_docentes`). Cualquier docente vinculado al curso adquiere de forma transparente los mismos privilegios de gestión. Asimismo, se implementó como regla de negocio crítica la imposibilidad de dejar un curso sin docentes.
 
 #### Exportación directa a Excel con formato listo para usar
 En vez de optar por un archivo de texto plano (como CSV) que requiera pasos adicionales de configuración o importación por parte del profesor, se eligió generar directamente una planilla Excel (.xlsx). La misma se diseñó con un formato visual claro y ordenado, incluyendo datos de contacto, estados de entrega diferenciados, calificaciones y promedios calculados automáticamente, permitiendo a los docentes volcar las notas a las actas institucionales o guardarlas de forma offline sin necesidad de editar la planilla manualmente.
@@ -40,7 +40,7 @@ Para acompañar a los usuarios durante sesiones prolongadas de corrección o est
 Como docente de un curso, quiero invitar y agregar otros profesores al equipo docente, para poder gestionar asignaciones, alumnos, entregas y correcciones de manera colaborativa.
 
 ### Valor aportado
-Permite el dictado conjunto de materias entre múltiples profesores, auxiliares y ayudantes de cátedra, distribuyendo equitativamente la carga de corrección, seguimiento de entregas y configuración de tareas sin requerir cuentas compartidas ni delegación externa de credenciales.
+Permite el dictado conjunto de materias entre múltiples profesores, auxiliares y ayudantes, distribuyendo equitativamente la carga de corrección, seguimiento de entregas y configuración de tareas sin requerir cuentas compartidas ni delegación externa de credenciales.
 
 ### Criterios de aceptación
 - En la vista del curso, debe existir la tab "Docentes".
