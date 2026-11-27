@@ -4,13 +4,13 @@
 
 ### Qué se agregó/modificó en esta iteración
 
-En esta cuarta entrega, UNQlassroom consolida las capacidades de trabajo colaborativo del cuerpo docente, fortalece la identidad institucional de los usuarios, habilita la interoperabilidad con herramientas de gestión académica externas y eleva la accesibilidad visual de la plataforma.
+En esta cuarta entrega, UNQlassroom consolida las capacidades de trabajo colaborativo del cuerpo docente, fortalece la identidad institucional de los usuarios, incorpora la exportación de planillas de calificaciones a Excel y eleva la accesibilidad visual de la plataforma.
 
 Las funcionalidades desarrolladas en esta iteración incluyen:
 
 - **Gestión Colaborativa del Equipo Docente**, permitiendo invitar, sumar y dar de baja a múltiples profesores en un curso con simetría operativa total para la administración de tareas, alumnos, correcciones y notas, incorporando una pestaña dedicada "Docentes" con estados en GitHub y salvaguardas para garantizar que ningún curso quede desprovisto de docentes a cargo.
 - **Datos Extendidos de Identidad y Contacto**, integrando en la sección "Mis Datos" la carga, edición y validación estricta del número de DNI y correo electrónico de contacto para docentes y alumnos, garantizando la consistencia y unicidad requerida para la confección de actas universitarias.
-- **Exportación de Planillas a Excel (.xlsx)**, proveyendo un mecanismo automatizado accesible desde el menú contextual del curso para generar y descargar un libro de cálculo oficial con la nómina de estudiantes, estados de cursada, notas por asignación y promedios calculados, presentado bajo un diseño visual profesional.
+- **Exportación de Planillas a Excel (.xlsx)**, proveyendo un mecanismo automatizado accesible desde el menú contextual del curso para generar y descargar un archivo con el listado de estudiantes, estados de cursada, notas por asignación y promedios calculados, presentado bajo un diseño visual profesional.
 - **Soporte Integral de Modo Claro y Modo Oscuro**, incorporando un control interactivo (toggle) dentro del menú de usuario para alternar instantáneamente la apariencia visual de la aplicación, optimizando contrastes en KPIs, tarjetas y badges para reducir la fatiga visual.
 
 ### Decisiones tomadas
